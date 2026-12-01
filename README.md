@@ -19,7 +19,7 @@ The host is `fs-starter`, which opens this package.
 
 ## What works today (base version 0.0.1)
 
-Installable and, with the host, opens the four frontends with the sample data. **Not done yet** (honest list in `KARTEN.md`): the module `text` does not exist yet (`fs-module-document` is planned), so the frontends show sample data only; the page tree is flat (the host does not resolve the parent of a page); the text of a page is not shown formatted; reading and editing mode are only a card.
+Installable and, with the host, opens the four frontends with the sample data. **Not done yet** (honest list in `KARTEN.md`): the module `fs-module-text` does not exist yet (`fs-module-document` is planned), so the frontends show sample data only; the page tree is flat (the host does not resolve the parent of a page); the text of a page is not shown formatted; reading and editing mode are only a card.
 
 ## Built with Claude
 
