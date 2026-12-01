@@ -1,0 +1,45 @@
+# Blueprint of fs-wikis (schema 2, ADR 0099). A program is data only (CLAUDE.md section 12): no Rust, no logic, no own types.
+# The pages live in the module `text` (the same module that documents and editors take; decision of the user, 2026-12-01); this program only describes how they are shown (forms) and how it is packaged.
+# Written 2026-12-01 (workflow programm-neu, base version). AI help: Claude Sonnet 5.5.
+schema = 2
+
+[program]
+name = "wikis"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "wikis"
+summary = { en = "Wikis: pages that link to each other", de = "Wikis: Seiten, die aufeinander verweisen" }
+description = { en = "Shows the page tree of a wiki, the search hits, one page and the history of a page. A wiki page is a page of the module text (ActivityStreams Page); the text is CommonMark.", de = "Zeigt den Seitenbaum eines Wikis, die Suchtreffer, eine Seite und den Verlauf einer Seite. Eine Wiki-Seite ist eine Seite des Moduls text (ActivityStreams Page); der Text ist CommonMark." }
+categories = ["Office", "Documentation"]
+
+[contract]
+version = "0.1"
+id = "0x6b1e93c4a07d52f8"
+
+# Art 1: the module `text` owns the type Page (and Revision). documents, editors and wikis use the same module.
+[[module]]
+name = "text"
+kind = "standard"
+version = "0.0.1"
+
+# The four frontends (forms descriptions, import form). Copied byte for byte from fs-forms `forms/wiki` at main adefcf81 (KARTEN.md cards 1 and 2).
+# `covers` is `all`: the contract of the module is not in fs-interfaces yet (KARTEN.md card 3).
+[[frontend]]
+standard = "wiki-tree"
+layout = "forms/W-F1-seitenbaum.toml"
+covers = "all"
+
+[[frontend]]
+standard = "wiki-search"
+layout = "forms/W-F2-suche.toml"
+covers = "all"
+
+[[frontend]]
+standard = "wiki-page"
+layout = "forms/W-F3-seite.toml"
+covers = "all"
+
+[[frontend]]
+standard = "wiki-history"
+layout = "forms/W-F4-verlauf.toml"
+covers = "all"

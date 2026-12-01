@@ -1,0 +1,14 @@
+# Die Wörter des Programms wikis, Deutsch (ADR 0057: MessageFormat 2). Jede Kennung braucht ihr englisches Gegenstück in en.mf2.
+# Die Schlüssel sind die, die die vier Forms-Beschreibungen in forms/ nennen (dieselben Wörter wie ihre [[message]]-Einträge).
+wiki-tree-title = FreeSynergy Wiki: Seitenbaum
+wiki-tree-empty-title = Noch keine Seiten
+wiki-tree-empty-text = Lege die erste Seite an.
+wiki-search-title = FreeSynergy Wiki: Suche
+wiki-search-empty-title = Nichts gefunden
+wiki-search-empty-text = Hier erscheinen Treffer mit Titel, Pfad und Ausschnitt.
+wiki-page-title = FreeSynergy Wiki: eine Seite
+wiki-page-empty-title = Keine Seite gewählt
+wiki-page-empty-text = Wähle eine Seite im Baum.
+wiki-history-title = FreeSynergy Wiki: Verlauf
+wiki-history-empty-title = Noch kein Verlauf
+wiki-history-empty-text = Hier erscheinen die Fassungen einer Seite, neueste zuerst.

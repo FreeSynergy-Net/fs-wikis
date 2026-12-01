@@ -1,0 +1,29 @@
+# Sample records of the type `Revision` (the versions of the page "Willkommen") for W-F4 (history), newest first.
+# `rows@1.0` has no channel "who": the author is shown in the channel `state` as a stand-in (card 6 of KARTEN.md).
+# UNVERIFIED: the type name `Revision` and the fields (at, by, summary) come from the plan and forms/KARTEN-fs-forms.md, not from a schema of the module `text`.
+type = "Revision"
+
+[[record]]
+at = "2026-11-24T18:05"
+by = "Mara"
+summary = "Links zu Erste Schritte, Fragen und Glossar ergänzt"
+
+[[record]]
+at = "2026-11-23T20:41"
+by = "Jonas"
+summary = "Satz zum Verlauf eingefügt"
+
+[[record]]
+at = "2026-11-22T10:15"
+by = "Lena"
+summary = "Rechtschreibung korrigiert"
+
+[[record]]
+at = "2026-11-21T16:30"
+by = "Mara"
+summary = "Erste Fassung der Startseite"
+
+[form.rows]
+label = "summary"
+columns = "at"
+state = "by"

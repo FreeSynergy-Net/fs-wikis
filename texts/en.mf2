@@ -1,0 +1,14 @@
+# The words of the program wikis, English (ADR 0057: MessageFormat 2). Every id needs a German twin in de.mf2.
+# Keys are the ones the four forms descriptions in forms/ name (same words as their [[message]] entries).
+wiki-tree-title = FreeSynergy Wiki: page tree
+wiki-tree-empty-title = No pages yet
+wiki-tree-empty-text = Create the first page.
+wiki-search-title = FreeSynergy Wiki: search
+wiki-search-empty-title = Nothing found
+wiki-search-empty-text = Hits with title, path and snippet appear here.
+wiki-page-title = FreeSynergy Wiki: one page
+wiki-page-empty-title = No page chosen
+wiki-page-empty-text = Choose a page in the tree.
+wiki-history-title = FreeSynergy Wiki: history
+wiki-history-empty-title = No history yet
+wiki-history-empty-text = The versions of a page appear here, newest first.

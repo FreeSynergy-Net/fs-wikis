@@ -1,0 +1,147 @@
+# Sample records of the type `Page` (the pages of a small help wiki, "Hilfe der Nachbarschaft") for W-F1 (tree), W-F2 (search), W-F3 (one page).
+# A wiki page is an ActivityStreams `Page` (extends `Document`): name, content + mediaType, attributedTo, updated (see .scratch/ideen/SCHNITT-documents-wikis.md of the project; module `text`).
+# The text of a page is CommonMark (`media-type` text/markdown). Every word here is a real word of an invented small help wiki; no real person, no real address.
+# UNVERIFIED: the type name `Page` and the field names (title, path, parent, summary, language, edited-by, state, updated, content, media-type) come from the plan and from forms/KARTEN-fs-forms.md, not from a schema of the module `text` (it does not exist yet; card 3).
+type = "Page"
+
+[[record]]
+title = "Willkommen"
+parent = ""
+path = "willkommen"
+summary = "Startseite der Hilfe: was es hier gibt und wo man anfängt."
+language = "de"
+edited-by = "Mara"
+state = "published"
+updated = "2026-11-24T18:05"
+media-type = "text/markdown"
+content = """
+# Willkommen
+
+Das ist die **Hilfe der Nachbarschaft**. Hier steht, wie wir uns gegenseitig helfen:
+
+- [Erste Schritte](erste-schritte) für alle, die neu sind
+- [Fragen und Antworten](fragen-und-antworten) für alles, was oft gefragt wird
+- das [Glossar](glossar) erklärt die Wörter
+
+Jede Seite darf von allen verbessert werden. Nichts geht verloren: der Verlauf merkt sich jede Fassung.
+"""
+
+[[record]]
+title = "Erste Schritte"
+path = "erste-schritte"
+parent = "Willkommen"
+summary = "Konto anlegen und den ersten Termin eintragen."
+language = "de"
+edited-by = "Jonas"
+state = "published"
+updated = "2026-11-25T09:40"
+media-type = "text/markdown"
+content = """
+# Erste Schritte
+
+1. Lege ein [Konto an](konto-anlegen).
+2. Trage deinen ersten [Termin ein](termin-eintragen).
+3. Schau im Seitenbaum, was es sonst gibt.
+"""
+
+[[record]]
+title = "Ein Konto anlegen"
+path = "erste-schritte/konto-anlegen"
+parent = "Erste Schritte"
+summary = "Wie du dich anmeldest und was du dafür brauchst."
+language = "de"
+edited-by = "Mara"
+state = "published"
+updated = "2026-11-26T14:12"
+media-type = "text/markdown"
+content = """
+# Ein Konto anlegen
+
+Du brauchst nur einen Namen und ein Passwort. Eine E-Mail-Adresse ist **freiwillig**.
+
+> Dein Passwort steht nie im Klartext in der Hilfe. Frag im Zweifel nach.
+"""
+
+[[record]]
+title = "Einen Termin eintragen"
+path = "erste-schritte/termin-eintragen"
+parent = "Erste Schritte"
+summary = "Ein Treffen mit Ort und Uhrzeit anlegen."
+language = "de"
+edited-by = "Jonas"
+state = "draft"
+updated = "2026-11-28T19:30"
+media-type = "text/markdown"
+content = """
+# Einen Termin eintragen
+
+Wähle den Tag, schreibe einen Titel und den Ort, zum Beispiel *Gemeindehaus, Raum 2*.
+"""
+
+[[record]]
+title = "Fragen und Antworten"
+path = "fragen-und-antworten"
+parent = "Willkommen"
+summary = "Die Fragen, die am häufigsten kommen."
+language = "de"
+edited-by = "Lena"
+state = "published"
+updated = "2026-11-27T11:20"
+media-type = "text/markdown"
+content = """
+# Fragen und Antworten
+
+Was kostet das? Nichts. Wer darf mitlesen? Nur die Gruppe, die du einlädst. Mehr dazu: [Datenschutz in Kürze](datenschutz).
+"""
+
+[[record]]
+title = "Datenschutz in Kürze"
+path = "fragen-und-antworten/datenschutz"
+parent = "Fragen und Antworten"
+summary = "Wer was sieht, in drei Sätzen."
+language = "de"
+edited-by = "Lena"
+state = "published"
+updated = "2026-11-29T08:55"
+media-type = "text/markdown"
+content = """
+# Datenschutz in Kürze
+
+Deine Daten gehören dir. Du entscheidest, wer sie sieht. Du kannst sie jederzeit mitnehmen.
+"""
+
+[[record]]
+title = "Glossar"
+path = "glossar"
+parent = "Willkommen"
+summary = "Wörter, die hier vorkommen, einfach erklärt."
+language = "de"
+edited-by = "Mara"
+state = "draft"
+updated = "2026-11-30T20:10"
+media-type = "text/markdown"
+content = """
+# Glossar
+
+**Gruppe**: Menschen, die etwas zusammen machen. **Wiki**: Seiten, die aufeinander verweisen.
+"""
+
+# tree@1: node = record, label = title, parent = the title of the parent page (a reference by name; the root has none).
+[form.tree]
+parent = "parent"
+label = "title"
+
+# rows@1 (search hits): label = the title; ONE field fits the channel `columns` (a record keeps one value per channel): the path.
+[form.rows]
+label = "title"
+columns = "path"
+state = "state"
+
+# single-record@1.2: one page as a whole. `fields` takes one field here; the text is `content`, its syntax `media-type`.
+[form.single-record]
+label = "title"
+summary = "summary"
+content = "content"
+media-type = "media-type"
+state = "state"
+fields = "path"
