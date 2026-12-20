@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.0.1 (unreleased)
-- First base version of the program `wikis` as a pure data package (no code): blueprint `scaffold.toml`, four frontends as forms descriptions (`forms/`), sample data as records (`sample/`), texts en/de (`texts/`), generated packaging (`packaging/`). Host: fs-starter. Data: module `text` (the same module that documents and editors use). CI files are not written yet (card 9).
-- Built with Claude (Claude Sonnet 5.5, AI help); see README.
+Version = tag.
 
-## 0.0.1 (noch nicht veröffentlicht)
-- Erste Grundversion des Programms `wikis` als reines Daten-Paket (ohne Code): Bauplan `scaffold.toml`, vier Frontends als Forms-Beschreibungen (`forms/`), sample data als Datensätze (`sample/`), Texte en/de (`texts/`), erzeugte Paketierung (`packaging/`). Host: fs-starter. Daten: Modul `text` (dasselbe Modul wie bei documents und editors). CI-Dateien fehlen noch (Karte 9).
+## 0.0.1
+
+Working version, only lightly tested, may change. Not released yet.
+
+- The wiki is a list of documents shown as pages (documents of the module `document`, the same module as fs-writers). The page editor is locked by the host and says so; there is no page tree, no links, no search and no history yet.
+- This replaces the earlier branch plan, which named a module `text` that does not exist: the branch had four forms (tree, search, page, history) over sample data of that module; they are not kept, the cards are in `CHECKLIST.md`.
+- Data package: two forms descriptions with sample data and words in English and German, generated packaging and CI callers pinned at fs-tool-release 7c8d7706 (the release caller builds the noarch RPM and the Windows x86_64 MSI), `starter_min` 0.14.0.
+- Written with the help of Claude Sonnet 5.5 (Anthropic).
