@@ -12,3 +12,14 @@
 - [ ] Frontend names: the forms say `extends = "net.freesynergy.Wikis"`; revisit when frontends become their own packages
 - [ ] Icon missing: the generated desktop file has no `Icon=` (icon set card)
 - [ ] Release only through CI from a tag, after the first landing and a review
+- [ ] 21.12. Two wiki frontends for a visible difference · A Confluence-like and a Notion-like wiki frontend, later
+- [ ] 21.12. Wiki Catalog and Repository lines · after the summary fix and the tag, the wiki gets its Catalog entry and Repository line (branch plus row)
+- [ ] 21.12. Wiki program as description over document module · A wiki program that lists documents as pages and shows the page view, read only, over the released document module, version 0.0.1; the old branch names a wrong base
+- [ ] 21.12. Wiki program with read and edit modes · The wiki program has a read mode and an edit mode; edit must be unlocked each time
+- [ ] 21.12. Wiki summary promises links that do not exist · the summary says pages link to each other, which is not true yet; fix the summary in English and German, regenerate with the tool, then tag 0.0.1
+- [ ] 21.12. Wiki tag v0.0.1 · the wiki first version landed on main; tag held until the summary fix (started)
+- [ ] 21.12. Wiki program prepared locally (not pushed): empty repo created; the root commit must be pushed to main first, then the programme branch (scaffold, forms, sample pages, texts, RPM) · proposed repo: fs-wikis (created empty) (started)
+- [ ] 21.12. Wiki program: CommonMark is not drawn yet (the text view is missing) · proposed repo: fs-wikis
+- [ ] 21.12. Wiki program: flat page tree, because the host does not resolve the parent field · proposed repo: fs-wikis
+- [ ] 21.12. Wiki program: read and edit mode (unlocking editing) is only a card · proposed repo: fs-wikis
+- [ ] 21.12. Wiki program: the starter run is not checked yet (only the sample host, four of four) · proposed repo: fs-wikis
