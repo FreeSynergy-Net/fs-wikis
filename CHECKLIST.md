@@ -23,3 +23,4 @@
 - [ ] 21.12. Wiki program: flat page tree, because the host does not resolve the parent field · proposed repo: fs-wikis
 - [ ] 21.12. Wiki program: read and edit mode (unlocking editing) is only a card · proposed repo: fs-wikis
 - [ ] 21.12. Wiki program: the starter run is not checked yet (only the sample host, four of four) · proposed repo: fs-wikis
+- [ ] 21.12. Folder levels (room, shelf, book) · Waits for decisions on the folder-level questions. (decision needed)
