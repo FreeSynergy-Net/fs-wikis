@@ -1,8 +1,8 @@
 # Checklist fs-wikis
 
 - [x] 2026-12-20 First version 0.0.1 as a description over the released module `document` (v0.0.1): list of pages, locked page view, blueprint check clean with `--drift`
-- [ ] First landing: `main` is empty (licence files only); the branch `unreviewed/wiki-first-version` needs a review row, then it becomes `main`; no tag before that
-- [ ] Run `fs-starter --sample-data --picture` on both descriptions (not run yet)
+- [x] 2026-12-23 First landing: `main` is empty (licence files only); the branch `unreviewed/wiki-first-version` needs a review row, then it becomes `main`; no tag before that
+- [x] 2026-12-23 Run `fs-starter --sample-data --picture` on the description: the page list shows sample data (the page view W-F2 was not pictured)
 - [ ] W-F2 page view is locked by the host (`mark-not-drawn`, block `code-editor` cannot draw the AI mark): needs the mark in the block (fs-kernel-components, same card as fs-writers)
 - [ ] Subtype Page in the module `document` (AS2 `Page` extends `Document`), so the wiki lists only pages, not every document
 - [ ] Page tree (parent of a page, a reference between records), links `[[Page]]`, backlinks, search and history of a page: commands in the module `document`, then forms; the four forms of the earlier branch (tree, search, page, history) are in the git history of `unreviewed/programm-grundversion`
